@@ -1,0 +1,58 @@
+/* Import Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@400;500;600;700&display=swap');
+
+:root {
+  /* Shiny Earendel Theme - Girl Kid Aesthetic */
+  --color-bg-primary: #fff0f5;
+  /* Lavender Blush */
+  --color-bg-secondary: #ffe4e1;
+  /* Misty Rose */
+  --color-bg-tertiary: #fff5ee;
+  /* Seashell */
+
+  --color-text-primary: #5d4037;
+  /* Warm Brown */
+  --color-text-secondary: #8d6e63;
+  /* Lighter Brown */
+  --color-text-muted: #bcaaa4;
+
+  --color-accent: #ff69b4;
+  /* Hot Pink */
+  --color-accent-glow: rgba(255, 105, 180, 0.5);
+
+  --color-border: #ffc1e3;
+  --color-border-hover: #ffb7b2;
+
+  /* Typography */
+  --font-sans: 'Quicksand', 'Inter', sans-serif;
+  /* Rounded, friendly font */
+  --font-serif: 'Pacifico', cursive;
+  /* Playful script font */
+
+  /* Spacing */
+  --spacing-xs: 0.25rem;
+  --spacing-sm: 0.5rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 1.5rem;
+  --spacing-xl: 2rem;
+  --spacing-2xl: 3rem;
+  --spacing-3xl: 5rem;
+
+  /* Layout */
+  --max-width: 1200px;
+  --header-height: 80px;
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-full: 9999px;
+
+  /* Animations */
+  --transition-fast: 200ms ease;
+  --transition-normal: 300ms ease;
+  --transition-slow: 500ms ease;
+
+  --shadow-sm: 0 2px 4px rgba(255, 182, 193, 0.2);
+  --shadow-md: 0 4px 8px rgba(255, 182, 193, 0.3);
+  --shadow-lg: 0 8px 16px rgba(255, 182, 193, 0.4);
+  --shadow-glow: 0 0 25px var(--color-accent-glow);
+}

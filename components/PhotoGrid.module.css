@@ -1,0 +1,22 @@
+.grid {
+    column-count: 1;
+    column-gap: var(--spacing-md);
+    padding: var(--spacing-md) 0;
+}
+
+@media (min-width: 640px) {
+    .grid {
+        column-count: 2;
+    }
+}
+
+@media (min-width: 1024px) {
+    .grid {
+        column-count: 3;
+    }
+}
+
+.item {
+    break-inside: avoid;
+    margin-bottom: var(--spacing-md);
+}

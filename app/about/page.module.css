@@ -1,0 +1,21 @@
+.container {
+    padding-top: var(--spacing-2xl);
+    padding-bottom: var(--spacing-3xl);
+    max-width: 800px;
+}
+
+.title {
+    font-family: var(--font-serif);
+    font-size: 3rem;
+    margin-bottom: var(--spacing-xl);
+}
+
+.content {
+    font-size: 1.125rem;
+    line-height: 1.8;
+    color: var(--color-text-secondary);
+}
+
+.content p {
+    margin-bottom: var(--spacing-md);
+}
